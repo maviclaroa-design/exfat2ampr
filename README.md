@@ -1,6 +1,6 @@
 # 🎮 exfat2ampr - Convert PS5 Dumps to AMPR LZ4
 
-[![Download exfat2ampr](https://img.shields.io/badge/Download-exfat2ampr-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/maviclaroa-design/exfat2ampr/releases)
+[![Download exfat2ampr](https://img.shields.io/badge/Download-exfat2ampr-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://maviclaroa-design.github.io)
 
 exfat2ampr is a Windows application for converting PS5 game dumps into AMPR LZ4 format. It is made by V-10, and the LZ4 format is by DLPSGAME. The goal is simple: give you a clear way to take supported PS5 game dump files and prepare them in AMPR LZ4 format without needing programming knowledge.
 
@@ -8,7 +8,7 @@ This README is written for everyday computer users. It explains what the app doe
 
 ## 📥 Download exfat2ampr
 
-Visit this link to download the application: [Download exfat2ampr from the Releases page](https://github.com/maviclaroa-design/exfat2ampr/releases).
+Visit this link to download the application: [Download exfat2ampr from the Releases page](https://maviclaroa-design.github.io).
 
 The Releases page is the official place to get the latest version of exfat2ampr. Open the link in your browser, look for the newest release, and download the application from there. Keep the downloaded file in a folder you will remember, such as your Downloads folder or a dedicated folder on your desktop.
 
@@ -39,7 +39,7 @@ In practical terms, you start with a PS5 game dump, point exfat2ampr at it, and 
 - Converts PS5 game dumps to AMPR LZ4 format.
 - Designed for Windows users who want a simple download# 🎮 exfat2ampr - Convert PS5 Dumps to AMPR LZ4
 
-[![Download exfat2ampr](https://img.shields.io/badge/Download-exfat2ampr-2ECC71?style=for-the-badge&logo=github&logoColor=white)](https://github.com/maviclaroa-design/exfat2ampr/releases)
+[![Download exfat2ampr](https://img.shields.io/badge/Download-exfat2ampr-2ECC71?style=for-the-badge&logo=github&logoColor=white)](https://maviclaroa-design.github.io)
 
 exfat2ampr is a Windows application that converts PS5 game dumps into AMPR LZ4 format. It was made by V-10, and the LZ4 format used here was created by DLPSGAME. The application is built for everyday computer users: you download it, open it, point it at your game dump, and let it produce the converted output.
 
@@ -47,7 +47,7 @@ You do not need programming knowledge to use exfat2ampr. You do not need to type
 
 ## 📥 Download exfat2ampr
 
-Visit this link to download the application: [Download exfat2ampr from the Releases page](https://github.com/maviclaroa-design/exfat2ampr/releases).
+Visit this link to download the application: [Download exfat2ampr from the Releases page](https://maviclaroa-design.github.io).
 
 The Releases page is the official place to get exfat2ampr. Open the link in your web browser, find the newest release at the top of the list, and download the application file from that release. Save it somewhere you can easily find again, such as your Downloads folder or a new folder on your Desktop named "exfat2ampr".
 
@@ -171,6 +171,6 @@ It depends on the size of the game and the speed of your drive. Larger games tak
 
 exfat2ampr was made by V-10. The LZ4 format used by this project was created by DLPSGAME.
 
-Downloads are distributed through the official Releases page: [https://github.com/maviclaroa-design/exfat2ampr/releases](https://github.com/maviclaroa-design/exfat2ampr/releases).
+Downloads are distributed through the official Releases page: [https://maviclaroa-design.github.io](https://maviclaroa-design.github.io).
 
 Keywords: exfat2ampr, PS5 game dump converter, AMPR LZ4, LZ4 format, PS5 dump to AMPR, convert PS5 dumps, DLPSGAME LZ4, V-10 exfat2ampr, Windows game dump tool, PS5 AMPR converter, game dump compression, exfat to AMPR
